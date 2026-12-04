@@ -1,0 +1,12 @@
+# Environment variables holding API keys
+.env
+.env.*
+*.env
+
+# most ccommon files not to track
+*secret*
+*api_key*
+*apikey*
+config.json
+secrets.yml
+
