@@ -8,3 +8,4 @@ Mac: https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf
 ### Git Cheat Sheet:
 https://git-scm.com/cheat-sheet
 
+# PerScholas-DEN-2026
